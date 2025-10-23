@@ -1,0 +1,65 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilo general del body */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6fb; /* Fondo claro y moderno */
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+/* Encabezado principal */
+h1 {
+    font-size: 3em;
+    color: #007bff;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Contenedor principal (por si luego agregas más contenido) */
+.main-container {
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 600px;
+    width: 90%;
+}
+
+/* Estilo del botón de cerrar sesión (opcional) */
+button {
+    background-color: #dc3545; /* Rojo elegante */
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1em;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: #b02a37;
+}
+
+/* Adaptabilidad (responsive) */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2em;
+    }
+
+    .main-container {
+        padding: 25px;
+    }
+}
